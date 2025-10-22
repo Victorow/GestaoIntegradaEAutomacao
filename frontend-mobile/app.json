@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Gestão de Compras Mobile",
+    "slug": "gestao-compras-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#667eea"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gestao.compras"
+    },
+    "android": {
+      "package": "com.gestao.compras"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
